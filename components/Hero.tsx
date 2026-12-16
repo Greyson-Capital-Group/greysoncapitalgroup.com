@@ -8,7 +8,7 @@ export default function Hero({ variant, label }: { variant: 'A' | 'B'; label?: s
   return (
     <section className="hero damask"><div className="wrap">
       <div>
-        <div className="eyebrow light">Greyson Capital Group · Multifamily {label && <Confirm>{label}</Confirm>}</div>
+        <div className="eyebrow light">Greyson Capital Group<sup className="reg-inline">®</sup> · Multifamily {label && <Confirm>{label}</Confirm>}</div>
         <h1 className="headline">{h.headline}</h1>
         <p className="hero-sub">{copy.hero.sub}</p>
         <div className="hero-metrics">

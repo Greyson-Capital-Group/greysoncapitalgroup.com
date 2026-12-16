@@ -11,7 +11,7 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link className="brand" href="/" onClick={() => setOpen(false)}>
-          <img src="/img/logo_horizontal_white.png" alt="Greyson Capital Group" />
+          <img src="/img/logo_horizontal_white.png" alt="Greyson Capital Group" /><sup className="reg" aria-label="registered trademark">®</sup>
         </Link>
         <button className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen(!open)}>
           {open ? 'Close' : 'Menu'}

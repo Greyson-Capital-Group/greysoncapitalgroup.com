@@ -15,7 +15,7 @@ export default function AboutPage() {
 
       <section><div className="wrap split">
         <div><div className="eyebrow">The firm</div><h2 style={{ marginTop: '14px' }}>Our story.</h2><div className="rule"></div>
-          <p className="lede small">Greyson Capital Group started with one 144-unit apartment community in Memphis, and it was built by people who had worked inside apartments, not just invested in them.</p>
+          <p className="lede small">Greyson Capital Group<sup className="reg-inline">®</sup> started with one 144-unit apartment community in Memphis, and it was built by people who had worked inside apartments, not just invested in them.</p>
           <p className="lede small" style={{ marginTop: '16px' }}>We grew by taking on the properties other owners avoided, distressed B/C workforce housing, and fixing them hands-on with conservative underwriting and our own construction and management teams.</p>
           <p className="lede small" style={{ marginTop: '16px' }}>What hasn't changed is how we work: buy at the right basis, protect investor capital, and tell investors the truth, good or bad.</p>
           <p style={{ marginTop: '16px' }}><Tag kind="DRAFT">Justin confirms the origin story</Tag></p>
